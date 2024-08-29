@@ -113,7 +113,7 @@ case "$comando" in
       estado)
         # mostrar las listas de fondos restantes
 
-        zparseopts -F -E -D f=completo -lock=completo || ayuda 1
+        zparseopts -F -E -D f=completo -full=completo || ayuda 1
 
         . $FONDO_MAS_RECIENTE
 
@@ -178,9 +178,8 @@ case "$comando" in
 
         [[ "${#nuevos}" -eq 0 ]] && return 0
 
-        fondos_inicio+=$nuevos
-
-        fondos_bloqueo+=$nuevos
+        fondos_inicio+=( "${nuevos[@]}" )
+        fondos_bloqueo+=( "${nuevos[@]}" )
 
         fondo_mas_reciente="${nuevos[-1]}"
         
