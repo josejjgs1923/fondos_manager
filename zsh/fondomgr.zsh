@@ -143,6 +143,8 @@ case "$comando" in
 
         termux-wallpaper -f "$FONDO" 
 
+        sleep 1
+
         [[ "${long[1]}" -eq 1 ]] && gen fondos_inicio
 
         salvar fondos_inicio $FONDOS_INICIO 
