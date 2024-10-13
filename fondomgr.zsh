@@ -1,7 +1,10 @@
 #!/usr/bin/env zsh
 
 RUTA_FONDOS=/sdcard/Pictures/fondos
-DIR_FONDOS=~/programacion/modulos/sh/datos/estado_fondos
+
+DIR_SCRIPT="${0:A:h}"
+DIR_FONDOS="$DIR_SCRIPT/estado_fondos"
+
 FONDOS_INICIO=$DIR_FONDOS/fondos_inicio.sh
 FONDOS_BLOQUEO=$DIR_FONDOS/fondos_bloqueo.sh
 FONDO_MAS_RECIENTE=$DIR_FONDOS/fondo_mas_reciente.sh
