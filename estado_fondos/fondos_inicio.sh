@@ -1,0 +1,1 @@
+typeset -g -a fondos_inicio=( 'anime art de un dragón asiático.jpg' 'arenas de colores.jpg' 'dinámica de fluidos.jpg' 'poster home burn home spooky.png' './patos dont touch my phone.jpg' './Ciencia y Astronomia.jpg' )
