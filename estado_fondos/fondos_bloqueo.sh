@@ -1,1 +1,0 @@
-typeset -g -a fondos_bloqueo=( 'Ramiel en el espacio.jpg' 'despegue de cohete multicolor.jpg' 'dragón de fantasía y scifi.jpg' 'fondo abstracto de fuego.jpg' 'time to be a dragon.jpg' 'vista del mar a través del dragon.jpg' )

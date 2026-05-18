@@ -3,7 +3,9 @@
 RUTA_FONDOS=/sdcard/Pictures/fondos
 
 DIR_SCRIPT="${0:A:h}"
-DIR_FONDOS="$DIR_SCRIPT/estado_fondos"
+DIR_FONDOS="${XDG_STATE_HOME:-$HOME/.local/state}/fondomgr/"
+
+mkdir -p "$DIR_FONDOS"
 
 FONDOS_INICIO=$DIR_FONDOS/fondos_inicio.sh
 FONDOS_BLOQUEO=$DIR_FONDOS/fondos_bloqueo.sh
